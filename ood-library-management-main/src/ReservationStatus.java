@@ -1,0 +1,1 @@
+enum ReservationStatus { WAITING, READY, FULFILLED, CANCELLED, EXPIRED }

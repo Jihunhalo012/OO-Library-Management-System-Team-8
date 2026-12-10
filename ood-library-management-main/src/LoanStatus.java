@@ -1,0 +1,1 @@
+enum LoanStatus { ACTIVE, RETURNED, RETURNED_LATE }
